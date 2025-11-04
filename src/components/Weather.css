@@ -1,0 +1,146 @@
+.weather {
+  place-self: center;
+  padding: 40px;
+  border-radius: 16px;
+  background-image: linear-gradient(45deg, #2f4680, #500ae4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* === Search bar === */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.search-bar input {
+  flex: 1;
+  height: 48px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  padding: 0 20px;
+  color: #333;
+  background-color: #ebfffc;
+  font-size: 16px;
+  transition: box-shadow 0.2s ease;
+}
+
+.search-bar input:focus {
+  box-shadow: 0 0 0 2px #80d8ff;
+}
+
+.search-btn {
+  border: none;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn:hover {
+  background-color: #d8f7f5;
+  transform: scale(1.05);
+}
+
+.search-btn img {
+  width: 24px;
+}
+
+/* === Weather display === */
+.weather-icon {
+  width: 150px;
+  margin: 25px 0 10px;
+}
+
+.temperature {
+  color: #fff;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.location {
+  color: #fff;
+  font-size: 32px;
+  margin-top: 8px;
+}
+
+/* === Data section === */
+.weather-data {
+  width: 100%;
+  margin-top: 30px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+}
+
+.weather-data .col {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.weather-data .col span {
+  display: block;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.weather-data .col img {
+  width: 26px;
+  margin-top: 8px;
+}
+
+/* === Messages === */
+.error-msg,
+.loading-msg {
+  color: #fff;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 16px;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.error-msg {
+  background-color: rgba(255, 0, 0, 0.3);
+}
+
+.loading-msg {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* === Responsive tweaks === */
+@media (max-width: 400px) {
+  .weather {
+    padding: 24px;
+  }
+
+  .temperature {
+    font-size: 56px;
+  }
+
+  .location {
+    font-size: 24px;
+  }
+
+  .weather-data {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
